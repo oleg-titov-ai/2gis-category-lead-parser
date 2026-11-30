@@ -567,3 +567,7 @@ The checks below are pending verification guidance, separate from the portfolio 
 ### Bicycle service evidence
 
 Represent bicycle pumps, public repair stands, staffed repair desks, supported repair types, and any usage fee only when the source states them explicitly. Keep self-service tools distinct from commercial repair services, and avoid inferring availability from a nearby bike shop or generic cycling category.
+
+### Family amenity evidence
+
+Record baby-changing tables, nursing rooms, stroller parking, and stroller access only when the source explicitly describes the amenity and its branch-specific availability. Keep these facts separate from generic family-friendly labels, avoid inferring accessibility or supervision, and preserve stated restrictions, fees, and observation time.
