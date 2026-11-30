@@ -571,3 +571,7 @@ Represent bicycle pumps, public repair stands, staffed repair desks, supported r
 ### Family amenity evidence
 
 Record baby-changing tables, nursing rooms, stroller parking, and stroller access only when the source explicitly describes the amenity and its branch-specific availability. Keep these facts separate from generic family-friendly labels, avoid inferring accessibility or supervision, and preserve stated restrictions, fees, and observation time.
+
+### On-site assistance evidence
+
+Record first-aid points, lost-and-found desks, and item-recovery contact procedures only when the source explicitly states the service for that branch. Keep emergency assistance distinct from medical care, avoid inferring staffed availability from venue size, and preserve stated hours, eligibility, fees, and temporary closures.
