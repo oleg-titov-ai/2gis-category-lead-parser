@@ -583,3 +583,7 @@ Record staffed luggage storage, self-service lockers, accepted item sizes, acces
 ### Printing and copying evidence
 
 Record document printing, photocopying, scanning, supported formats, page limits, and fees only when the source explicitly states the service for that location. Keep customer self-service equipment separate from staffed business services, and avoid inferring availability from a public computer or office-supply category.
+
+### Financial terminal evidence
+
+Record ATMs, cash-deposit machines, currency exchange, payment terminals, supported operations, access hours, and stated fees only from explicit branch evidence. Keep bank-operated and venue-operated machines distinct, avoid inferring card networks or cash availability, and preserve temporary outages and customer restrictions.
