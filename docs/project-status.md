@@ -579,3 +579,7 @@ Record first-aid points, lost-and-found desks, and item-recovery contact procedu
 ### Luggage storage evidence
 
 Record staffed luggage storage, self-service lockers, accepted item sizes, access hours, and fees only when the source explicitly states them for the branch. Keep parcel lockers and coat checks as separate services, avoid inferring security or insurance, and preserve temporary closures and customer-only restrictions.
+
+### Printing and copying evidence
+
+Record document printing, photocopying, scanning, supported formats, page limits, and fees only when the source explicitly states the service for that location. Keep customer self-service equipment separate from staffed business services, and avoid inferring availability from a public computer or office-supply category.
