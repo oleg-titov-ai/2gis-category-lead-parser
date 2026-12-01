@@ -587,3 +587,7 @@ Record document printing, photocopying, scanning, supported formats, page limits
 ### Financial terminal evidence
 
 Record ATMs, cash-deposit machines, currency exchange, payment terminals, supported operations, access hours, and stated fees only from explicit branch evidence. Keep bank-operated and venue-operated machines distinct, avoid inferring card networks or cash availability, and preserve temporary outages and customer restrictions.
+
+### Ticket-machine evidence
+
+Record ticket machines, supported ticket types, accepted payment methods, operating hours, and stated fees only when the source explicitly describes the machine at that location. Keep transport, parking, queue, and event kiosks distinct, and avoid inferring live availability, change-making, or staffed assistance.
