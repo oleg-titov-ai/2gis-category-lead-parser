@@ -591,3 +591,7 @@ Record ATMs, cash-deposit machines, currency exchange, payment terminals, suppor
 ### Ticket-machine evidence
 
 Record ticket machines, supported ticket types, accepted payment methods, operating hours, and stated fees only when the source explicitly describes the machine at that location. Keep transport, parking, queue, and event kiosks distinct, and avoid inferring live availability, change-making, or staffed assistance.
+
+### Drinking-water evidence
+
+Record drinking fountains, bottle-refill stations, water temperature options, access hours, and fees only when the source explicitly states them for that location. Keep free water, retail beverages, and staff-only dispensers distinct, and avoid inferring potability, filtration, accessibility, or live availability.
