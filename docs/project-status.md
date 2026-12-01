@@ -575,3 +575,7 @@ Record baby-changing tables, nursing rooms, stroller parking, and stroller acces
 ### On-site assistance evidence
 
 Record first-aid points, lost-and-found desks, and item-recovery contact procedures only when the source explicitly states the service for that branch. Keep emergency assistance distinct from medical care, avoid inferring staffed availability from venue size, and preserve stated hours, eligibility, fees, and temporary closures.
+
+### Luggage storage evidence
+
+Record staffed luggage storage, self-service lockers, accepted item sizes, access hours, and fees only when the source explicitly states them for the branch. Keep parcel lockers and coat checks as separate services, avoid inferring security or insurance, and preserve temporary closures and customer-only restrictions.
