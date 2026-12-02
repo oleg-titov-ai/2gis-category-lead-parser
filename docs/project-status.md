@@ -611,3 +611,7 @@ Record wall outlets, USB ports, cable loans, charging lockers, and power-bank re
 ## Evidence note — defibrillator availability
 
 Record an automated external defibrillator (AED) only when a source explicitly states that one is available at the location. Keep public access, staff-only access, temporary unavailability, and unknown status distinct; do not infer readiness, maintenance, operating hours, training, or emergency-response capability, and keep AED fields out of identity and deduplication keys.
+
+## Evidence note — pet water amenities
+
+Record pet drinking-water stations or water bowls only when a source explicitly states that the amenity is provided at the location. Keep complimentary, paid, seasonal, request-only, and unavailable service distinct; do not infer cleanliness, refilling frequency, pet access rules, bowl material, or current availability, and keep these fields out of identity and deduplication keys.
