@@ -607,3 +607,7 @@ Record public Wi-Fi, access conditions, login requirements, time limits, and sta
 ### Device-charging evidence
 
 Record wall outlets, USB ports, cable loans, charging lockers, and power-bank rental only when the source explicitly states the service for that location. Keep free power, paid rental, and retail accessories distinct, and avoid inferring connector types, electrical safety, compatibility, security, or current availability.
+
+## Evidence note — defibrillator availability
+
+Record an automated external defibrillator (AED) only when a source explicitly states that one is available at the location. Keep public access, staff-only access, temporary unavailability, and unknown status distinct; do not infer readiness, maintenance, operating hours, training, or emergency-response capability, and keep AED fields out of identity and deduplication keys.
