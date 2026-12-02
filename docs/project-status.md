@@ -599,3 +599,7 @@ Record drinking fountains, bottle-refill stations, water temperature options, ac
 ### Coat-check evidence
 
 Record staffed coat checks, self-service cloakrooms, accepted item types, seasonal hours, fees, and claim-token requirements only when the source explicitly states them for the location. Keep luggage storage and lockers separate, and avoid inferring security, insurance, supervision, or current capacity.
+
+### Wi-Fi evidence
+
+Record public Wi-Fi, access conditions, login requirements, time limits, and stated fees only when the source explicitly describes the service for that location. Keep customer, guest, staff, and municipal networks distinct, and never collect passwords or infer security, speed, reliability, or current availability.
