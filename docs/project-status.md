@@ -595,3 +595,7 @@ Record ticket machines, supported ticket types, accepted payment methods, operat
 ### Drinking-water evidence
 
 Record drinking fountains, bottle-refill stations, water temperature options, access hours, and fees only when the source explicitly states them for that location. Keep free water, retail beverages, and staff-only dispensers distinct, and avoid inferring potability, filtration, accessibility, or live availability.
+
+### Coat-check evidence
+
+Record staffed coat checks, self-service cloakrooms, accepted item types, seasonal hours, fees, and claim-token requirements only when the source explicitly states them for the location. Keep luggage storage and lockers separate, and avoid inferring security, insurance, supervision, or current capacity.
