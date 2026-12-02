@@ -603,3 +603,7 @@ Record staffed coat checks, self-service cloakrooms, accepted item types, season
 ### Wi-Fi evidence
 
 Record public Wi-Fi, access conditions, login requirements, time limits, and stated fees only when the source explicitly describes the service for that location. Keep customer, guest, staff, and municipal networks distinct, and never collect passwords or infer security, speed, reliability, or current availability.
+
+### Device-charging evidence
+
+Record wall outlets, USB ports, cable loans, charging lockers, and power-bank rental only when the source explicitly states the service for that location. Keep free power, paid rental, and retail accessories distinct, and avoid inferring connector types, electrical safety, compatibility, security, or current availability.
