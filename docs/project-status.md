@@ -615,3 +615,7 @@ Record an automated external defibrillator (AED) only when a source explicitly s
 ## Evidence note — pet water amenities
 
 Record pet drinking-water stations or water bowls only when a source explicitly states that the amenity is provided at the location. Keep complimentary, paid, seasonal, request-only, and unavailable service distinct; do not infer cleanliness, refilling frequency, pet access rules, bowl material, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Evidence note — mobility-equipment loans
+
+Record wheelchair, mobility-scooter, walker, or other mobility-aid rental or loan only when a source explicitly states the service for that location. Keep complimentary, paid, deposit-required, reservation-only, staff-assisted, and unavailable states distinct; do not infer fit, safety, inventory, accessibility, or current availability, and keep these fields out of identity and deduplication keys.
