@@ -627,3 +627,7 @@ Record a sensory room, quiet room, low-stimulation area, or sensory-break space 
 ## Evidence note — assistive-listening systems
 
 Record hearing loops, infrared or radio assistive-listening systems, receiver loans, or captioning devices only when a source explicitly states the service for that location. Keep installed, request-only, deposit-required, staff-assisted, temporarily unavailable, and unknown status distinct; do not infer compatibility, coverage, maintenance, privacy, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Evidence note — service-animal relief areas
+
+Record a service-animal relief area, waste station, or designated water point only when a source explicitly states that it is available at the location. Keep indoor, outdoor, access-restricted, request-only, temporarily unavailable, and unknown status distinct; do not infer cleanliness, accessibility, supplies, pet policy, maintenance, or current availability, and keep these fields out of identity and deduplication keys.
