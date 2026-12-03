@@ -619,3 +619,7 @@ Record pet drinking-water stations or water bowls only when a source explicitly 
 ## Evidence note — mobility-equipment loans
 
 Record wheelchair, mobility-scooter, walker, or other mobility-aid rental or loan only when a source explicitly states the service for that location. Keep complimentary, paid, deposit-required, reservation-only, staff-assisted, and unavailable states distinct; do not infer fit, safety, inventory, accessibility, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Evidence note — sensory and quiet rooms
+
+Record a sensory room, quiet room, low-stimulation area, or sensory-break space only when a source explicitly states that the facility exists at the location. Keep public, appointment-only, staff-assisted, age-limited, temporarily unavailable, and unknown access distinct; do not infer clinical suitability, supervision, equipment, privacy, or current availability, and keep these fields out of identity and deduplication keys.
