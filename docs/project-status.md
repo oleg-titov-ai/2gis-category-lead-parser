@@ -623,3 +623,7 @@ Record wheelchair, mobility-scooter, walker, or other mobility-aid rental or loa
 ## Evidence note — sensory and quiet rooms
 
 Record a sensory room, quiet room, low-stimulation area, or sensory-break space only when a source explicitly states that the facility exists at the location. Keep public, appointment-only, staff-assisted, age-limited, temporarily unavailable, and unknown access distinct; do not infer clinical suitability, supervision, equipment, privacy, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Evidence note — assistive-listening systems
+
+Record hearing loops, infrared or radio assistive-listening systems, receiver loans, or captioning devices only when a source explicitly states the service for that location. Keep installed, request-only, deposit-required, staff-assisted, temporarily unavailable, and unknown status distinct; do not infer compatibility, coverage, maintenance, privacy, or current availability, and keep these fields out of identity and deduplication keys.
