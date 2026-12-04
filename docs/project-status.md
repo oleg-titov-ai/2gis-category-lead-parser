@@ -631,3 +631,7 @@ Record hearing loops, infrared or radio assistive-listening systems, receiver lo
 ## Evidence note — service-animal relief areas
 
 Record a service-animal relief area, waste station, or designated water point only when a source explicitly states that it is available at the location. Keep indoor, outdoor, access-restricted, request-only, temporarily unavailable, and unknown status distinct; do not infer cleanliness, accessibility, supplies, pet policy, maintenance, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Evidence note — audio-description services
+
+Record audio description, descriptive narration, or compatible receiver availability only when a source explicitly states the service for that location or event type. Keep scheduled, on-request, device-loan, app-based, language-specific, temporarily unavailable, and unknown status distinct; do not infer coverage, quality, compatibility, staffing, or current availability, and keep these fields out of identity and deduplication keys.
