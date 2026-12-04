@@ -639,3 +639,7 @@ Record audio description, descriptive narration, or compatible receiver availabi
 ## Evidence note — tactile signage and maps
 
 Record tactile signs, raised-letter labels, Braille signage, or tactile maps only when a source explicitly states that the feature is present at the location. Keep permanent, portable, request-only, partial-area, temporarily unavailable, language-specific, and unknown status distinct; do not infer standards compliance, coverage, readability, maintenance, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Evidence note — real-time captions
+
+Record CART, live transcription, speech-to-text captions, or venue-provided real-time caption displays only when a source explicitly states the service for that location or event type. Keep scheduled, request-only, device-based, app-based, language-specific, temporarily unavailable, and unknown status distinct; do not infer accuracy, latency, staffing, privacy, compatibility, or current availability, and keep these fields out of identity and deduplication keys.
