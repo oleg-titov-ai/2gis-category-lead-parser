@@ -643,3 +643,7 @@ Record tactile signs, raised-letter labels, Braille signage, or tactile maps onl
 ## Evidence note — real-time captions
 
 Record CART, live transcription, speech-to-text captions, or venue-provided real-time caption displays only when a source explicitly states the service for that location or event type. Keep scheduled, request-only, device-based, app-based, language-specific, temporarily unavailable, and unknown status distinct; do not infer accuracy, latency, staffing, privacy, compatibility, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Evidence note — accessible parking
+
+Record designated accessible parking bays, permit requirements, loading zones, or step-free routes from parking only when a source explicitly states them for the location. Keep public, customer-only, permit-controlled, paid, time-limited, temporarily unavailable, and unknown status distinct; do not infer dimensions, enforcement, surface condition, route safety, legal compliance, or current availability, and keep these fields out of identity and deduplication keys.
