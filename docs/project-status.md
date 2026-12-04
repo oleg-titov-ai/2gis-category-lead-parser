@@ -647,3 +647,7 @@ Record CART, live transcription, speech-to-text captions, or venue-provided real
 ## Evidence note — accessible parking
 
 Record designated accessible parking bays, permit requirements, loading zones, or step-free routes from parking only when a source explicitly states them for the location. Keep public, customer-only, permit-controlled, paid, time-limited, temporarily unavailable, and unknown status distinct; do not infer dimensions, enforcement, surface condition, route safety, legal compliance, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Evidence note — sign-language interpretation
+
+Record sign-language interpreters, video remote interpreting, signed tours, or signed event sessions only when a source explicitly states the service for that location or event type. Keep scheduled, request-only, advance-booking, remote, language-specific, temporarily unavailable, and unknown status distinct; do not infer interpreter qualification, privacy, coverage, staffing, or current availability, and keep these fields out of identity and deduplication keys.
