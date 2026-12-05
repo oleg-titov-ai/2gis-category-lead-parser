@@ -663,3 +663,7 @@ When a source explicitly provides entrance accessibility details, record doorway
 ## Accessible service-counter evidence
 
 Record service-counter height, knee clearance, and an available seated service option only when a source states them explicitly. Preserve whether each detail was measured, venue-provided, or third-party reported, along with the observation date. Keep these fields separate from entrance and restroom accessibility, and do not infer overall compliance from a single accessible counter.
+
+## Elevator dimension evidence
+
+Record elevator door clear width, cabin width and depth, control height, and stated capacity as separate fields only when a source provides them explicitly. Preserve whether each value was measured, venue-provided, or third-party reported, plus the observation date. Do not infer wheelchair usability or building-wide accessibility from the presence of an elevator or one favorable dimension.
