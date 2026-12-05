@@ -655,3 +655,7 @@ Record sign-language interpreters, video remote interpreting, signed tours, or s
 ## Evidence note — wheelchair seating spaces
 
 Record designated wheelchair seating, companion seating, transfer seats, or removable-seat areas only when a source explicitly states the arrangement for that location or event type. Keep permanent, reservation-only, staff-assisted, limited-view, temporarily unavailable, and unknown status distinct; do not infer dimensions, sightlines, route accessibility, safety, legal compliance, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Entrance clear-width evidence
+
+When a source explicitly provides entrance accessibility details, record doorway clear width, threshold height, and automatic-door availability as separate evidence fields. Preserve whether each value was measured, stated by the venue, or reported by a third party, and keep the source timestamp. Do not infer legal compliance or wheelchair suitability from a single dimension or an accessibility label.
