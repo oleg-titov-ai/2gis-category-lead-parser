@@ -659,3 +659,7 @@ Record designated wheelchair seating, companion seating, transfer seats, or remo
 ## Entrance clear-width evidence
 
 When a source explicitly provides entrance accessibility details, record doorway clear width, threshold height, and automatic-door availability as separate evidence fields. Preserve whether each value was measured, stated by the venue, or reported by a third party, and keep the source timestamp. Do not infer legal compliance or wheelchair suitability from a single dimension or an accessibility label.
+
+## Accessible service-counter evidence
+
+Record service-counter height, knee clearance, and an available seated service option only when a source states them explicitly. Preserve whether each detail was measured, venue-provided, or third-party reported, along with the observation date. Keep these fields separate from entrance and restroom accessibility, and do not infer overall compliance from a single accessible counter.
