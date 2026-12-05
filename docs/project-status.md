@@ -667,3 +667,7 @@ Record service-counter height, knee clearance, and an available seated service o
 ## Elevator dimension evidence
 
 Record elevator door clear width, cabin width and depth, control height, and stated capacity as separate fields only when a source provides them explicitly. Preserve whether each value was measured, venue-provided, or third-party reported, plus the observation date. Do not infer wheelchair usability or building-wide accessibility from the presence of an elevator or one favorable dimension.
+
+## Stair accessibility evidence
+
+Record step count, riser height, tread depth, handrail height, landing availability, and visual edge contrast only when a source states or measures them explicitly. Preserve the evidence type and observation date for each value, and keep stairs separate from ramp, lift, and entrance records. Do not infer overall route accessibility or regulatory compliance from one favorable stair feature.
