@@ -651,3 +651,7 @@ Record designated accessible parking bays, permit requirements, loading zones, o
 ## Evidence note — sign-language interpretation
 
 Record sign-language interpreters, video remote interpreting, signed tours, or signed event sessions only when a source explicitly states the service for that location or event type. Keep scheduled, request-only, advance-booking, remote, language-specific, temporarily unavailable, and unknown status distinct; do not infer interpreter qualification, privacy, coverage, staffing, or current availability, and keep these fields out of identity and deduplication keys.
+
+## Evidence note — wheelchair seating spaces
+
+Record designated wheelchair seating, companion seating, transfer seats, or removable-seat areas only when a source explicitly states the arrangement for that location or event type. Keep permanent, reservation-only, staff-assisted, limited-view, temporarily unavailable, and unknown status distinct; do not infer dimensions, sightlines, route accessibility, safety, legal compliance, or current availability, and keep these fields out of identity and deduplication keys.
