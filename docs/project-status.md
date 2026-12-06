@@ -671,3 +671,7 @@ Record elevator door clear width, cabin width and depth, control height, and sta
 ## Stair accessibility evidence
 
 Record step count, riser height, tread depth, handrail height, landing availability, and visual edge contrast only when a source states or measures them explicitly. Preserve the evidence type and observation date for each value, and keep stairs separate from ramp, lift, and entrance records. Do not infer overall route accessibility or regulatory compliance from one favorable stair feature.
+
+## Door opening-force evidence
+
+Record measured door opening force, closer timing, hold-open behavior, and test direction only when a source provides them explicitly. Preserve the measurement method, units, evidence type, and observation date, and keep these values separate from clear width, threshold, and automatic-door fields. Do not infer accessibility compliance or independent usability from one favorable force measurement.
