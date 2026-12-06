@@ -675,3 +675,7 @@ Record step count, riser height, tread depth, handrail height, landing availabil
 ## Door opening-force evidence
 
 Record measured door opening force, closer timing, hold-open behavior, and test direction only when a source provides them explicitly. Preserve the measurement method, units, evidence type, and observation date, and keep these values separate from clear width, threshold, and automatic-door fields. Do not infer accessibility compliance or independent usability from one favorable force measurement.
+
+## Curb-ramp evidence
+
+Record curb-ramp running slope, cross slope, clear width, landing size, tactile warning, and obstruction status only when a source states or measures them explicitly. Preserve units, measurement method, evidence type, and observation date, and keep curb ramps separate from building ramps and entrances. Do not infer route continuity or regulatory compliance from a single favorable curb cut.
