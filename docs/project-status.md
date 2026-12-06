@@ -683,3 +683,7 @@ Record curb-ramp running slope, cross slope, clear width, landing size, tactile 
 ## Boarding-gap evidence
 
 Record platform height, horizontal gap, vertical step, bridge-plate availability, and boarding-assistance requirements only when a source states or measures them explicitly. Preserve units, vehicle or platform context, evidence type, and observation date, and keep boarding details separate from station entrance accessibility. Do not infer step-free travel across an entire route from one favorable platform measurement.
+
+## Accessible-shower evidence
+
+Record shower entry type, threshold height, clear floor area, fixed or folding seat, grab-bar layout, control reach, and handheld shower availability only when a source states them explicitly. Preserve evidence type and observation date, and keep shower details separate from toilet and general room accessibility. Do not infer transfer safety or regulatory compliance from a single favorable feature.
