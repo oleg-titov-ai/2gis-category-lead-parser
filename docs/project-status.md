@@ -679,3 +679,7 @@ Record measured door opening force, closer timing, hold-open behavior, and test 
 ## Curb-ramp evidence
 
 Record curb-ramp running slope, cross slope, clear width, landing size, tactile warning, and obstruction status only when a source states or measures them explicitly. Preserve units, measurement method, evidence type, and observation date, and keep curb ramps separate from building ramps and entrances. Do not infer route continuity or regulatory compliance from a single favorable curb cut.
+
+## Boarding-gap evidence
+
+Record platform height, horizontal gap, vertical step, bridge-plate availability, and boarding-assistance requirements only when a source states or measures them explicitly. Preserve units, vehicle or platform context, evidence type, and observation date, and keep boarding details separate from station entrance accessibility. Do not infer step-free travel across an entire route from one favorable platform measurement.
