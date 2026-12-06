@@ -687,3 +687,7 @@ Record platform height, horizontal gap, vertical step, bridge-plate availability
 ## Accessible-shower evidence
 
 Record shower entry type, threshold height, clear floor area, fixed or folding seat, grab-bar layout, control reach, and handheld shower availability only when a source states them explicitly. Preserve evidence type and observation date, and keep shower details separate from toilet and general room accessibility. Do not infer transfer safety or regulatory compliance from a single favorable feature.
+
+## Accessible-pool evidence
+
+Record pool-lift availability, lift capacity, transfer-wall details, sloped or zero-depth entry, handrail configuration, and aquatic-wheelchair availability only when a source states them explicitly. Preserve evidence type and observation date, and keep pool entry separate from changing-room, shower, and general venue accessibility. Do not infer safe independent use or regulatory compliance from one access feature.
