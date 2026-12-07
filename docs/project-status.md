@@ -691,3 +691,7 @@ Record shower entry type, threshold height, clear floor area, fixed or folding s
 ## Accessible-pool evidence
 
 Record pool-lift availability, lift capacity, transfer-wall details, sloped or zero-depth entry, handrail configuration, and aquatic-wheelchair availability only when a source states them explicitly. Preserve evidence type and observation date, and keep pool entry separate from changing-room, shower, and general venue accessibility. Do not infer safe independent use or regulatory compliance from one access feature.
+
+## Accessible-playground evidence
+
+Record step-free route, resilient surfacing, transfer platforms, supported swings, ground-level activities, sensory features, and accessible seating only when a source states them explicitly. Preserve evidence type and observation date, and keep playground access separate from nearby parking, toilets, and general park accessibility. Do not infer inclusive independent use from one accessible-looking play element.
