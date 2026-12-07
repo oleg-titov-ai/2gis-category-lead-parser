@@ -703,3 +703,7 @@ Record bed height, clear transfer space at each side and the foot, under-bed cle
 ## Service-animal relief evidence
 
 Record a service-animal relief area only when a source explicitly describes or locates it. Capture route accessibility, surface, dimensions, waste-disposal facilities, lighting, operating hours, access restrictions, evidence type, and observation date separately; do not infer availability from a general pet-friendly policy or nearby landscaping. Keep unknown fields explicit and avoid claiming legal compliance from amenity presence alone.
+
+## Changing Places toilet evidence
+
+Use the label `Changing Places` only when a source explicitly confirms the facility or documents the required equipment. Record room location, step-free route, adult-sized changing bench, hoist type and coverage, clear transfer space, privacy provisions, opening hours, access method, evidence type, and observation date separately. Do not infer this designation from a standard accessible toilet or baby-changing table, and preserve unknown fields without claiming compliance.
