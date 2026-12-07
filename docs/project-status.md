@@ -707,3 +707,7 @@ Record a service-animal relief area only when a source explicitly describes or l
 ## Changing Places toilet evidence
 
 Use the label `Changing Places` only when a source explicitly confirms the facility or documents the required equipment. Record room location, step-free route, adult-sized changing bench, hoist type and coverage, clear transfer space, privacy provisions, opening hours, access method, evidence type, and observation date separately. Do not infer this designation from a standard accessible toilet or baby-changing table, and preserve unknown fields without claiming compliance.
+
+## Wheelchair charging-point evidence
+
+Record a wheelchair charging point only when a source explicitly describes a designated, publicly usable facility. Capture connector or outlet type, voltage where stated, reachable height, clear approach space, indoor or outdoor location, operating hours, access restrictions, evidence type, and observation date separately. Do not infer availability from a general wall outlet, and preserve unknown compatibility without claiming suitability for every mobility device.
