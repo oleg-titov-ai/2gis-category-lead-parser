@@ -695,3 +695,7 @@ Record pool-lift availability, lift capacity, transfer-wall details, sloped or z
 ## Accessible-playground evidence
 
 Record step-free route, resilient surfacing, transfer platforms, supported swings, ground-level activities, sensory features, and accessible seating only when a source states them explicitly. Preserve evidence type and observation date, and keep playground access separate from nearby parking, toilets, and general park accessibility. Do not infer inclusive independent use from one accessible-looking play element.
+
+## Accessible-bed evidence
+
+Record bed height, clear transfer space at each side and the foot, under-bed clearance, adjustable features, and reachable controls only when a source states or measures them explicitly. Preserve units, evidence type, room category, and observation date, and keep bed details separate from bathroom and general room accessibility. Do not infer safe transfer or regulatory compliance from one favorable dimension.
