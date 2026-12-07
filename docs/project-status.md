@@ -699,3 +699,7 @@ Record step-free route, resilient surfacing, transfer platforms, supported swing
 ## Accessible-bed evidence
 
 Record bed height, clear transfer space at each side and the foot, under-bed clearance, adjustable features, and reachable controls only when a source states or measures them explicitly. Preserve units, evidence type, room category, and observation date, and keep bed details separate from bathroom and general room accessibility. Do not infer safe transfer or regulatory compliance from one favorable dimension.
+
+## Service-animal relief evidence
+
+Record a service-animal relief area only when a source explicitly describes or locates it. Capture route accessibility, surface, dimensions, waste-disposal facilities, lighting, operating hours, access restrictions, evidence type, and observation date separately; do not infer availability from a general pet-friendly policy or nearby landscaping. Keep unknown fields explicit and avoid claiming legal compliance from amenity presence alone.
