@@ -719,3 +719,7 @@ Record an accessible drinking fountain only when a source explicitly describes o
 ## Accessible ticket-machine audio evidence
 
 Record accessible audio guidance for a ticket or payment machine only when a source explicitly describes the feature or a verified observation confirms it. Capture headphone or speaker output, connector type and location, volume control, tactile activation, screen-reader synchronization, supported languages, operating hours, evidence type, and observation date separately. Do not infer accessibility from audible alerts alone, and preserve unknown privacy or compatibility details.
+
+## Service-counter hearing-loop evidence
+
+Record a hearing loop at a service counter only when a source explicitly confirms the system or a verified observation identifies the standard loop symbol and working equipment. Capture counter location, fixed or portable type, test status, staff availability, operating hours, evidence type, and observation date separately. Do not infer coverage from a generic accessibility claim, and keep unknown maintenance or compatibility details explicit.
