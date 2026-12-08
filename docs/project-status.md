@@ -715,3 +715,7 @@ Record a wheelchair charging point only when a source explicitly describes a des
 ## Accessible drinking-fountain evidence
 
 Record an accessible drinking fountain only when a source explicitly describes or measures the unit. Capture spout height, knee and toe clearance, clear approach space, operating force, reachable controls, bottle-filler availability, route accessibility, evidence type, and observation date separately. Do not infer accessibility from the presence of a standard fountain, and preserve unknown dimensions without claiming compliance.
+
+## Accessible ticket-machine audio evidence
+
+Record accessible audio guidance for a ticket or payment machine only when a source explicitly describes the feature or a verified observation confirms it. Capture headphone or speaker output, connector type and location, volume control, tactile activation, screen-reader synchronization, supported languages, operating hours, evidence type, and observation date separately. Do not infer accessibility from audible alerts alone, and preserve unknown privacy or compatibility details.
