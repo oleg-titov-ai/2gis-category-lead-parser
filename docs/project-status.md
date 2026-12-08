@@ -723,3 +723,7 @@ Record accessible audio guidance for a ticket or payment machine only when a sou
 ## Service-counter hearing-loop evidence
 
 Record a hearing loop at a service counter only when a source explicitly confirms the system or a verified observation identifies the standard loop symbol and working equipment. Capture counter location, fixed or portable type, test status, staff availability, operating hours, evidence type, and observation date separately. Do not infer coverage from a generic accessibility claim, and keep unknown maintenance or compatibility details explicit.
+
+## Quiet-room evidence
+
+Record a quiet or sensory-rest room only when a source explicitly describes a designated space. Capture location, step-free route, booking or access rules, occupancy, lighting and sound controls, seating, supervision requirements, operating hours, evidence type, and observation date separately. Do not infer availability from a generally quiet area, prayer room, or first-aid room, and preserve unknown suitability details.
