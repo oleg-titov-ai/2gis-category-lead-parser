@@ -711,3 +711,7 @@ Use the label `Changing Places` only when a source explicitly confirms the facil
 ## Wheelchair charging-point evidence
 
 Record a wheelchair charging point only when a source explicitly describes a designated, publicly usable facility. Capture connector or outlet type, voltage where stated, reachable height, clear approach space, indoor or outdoor location, operating hours, access restrictions, evidence type, and observation date separately. Do not infer availability from a general wall outlet, and preserve unknown compatibility without claiming suitability for every mobility device.
+
+## Accessible drinking-fountain evidence
+
+Record an accessible drinking fountain only when a source explicitly describes or measures the unit. Capture spout height, knee and toe clearance, clear approach space, operating force, reachable controls, bottle-filler availability, route accessibility, evidence type, and observation date separately. Do not infer accessibility from the presence of a standard fountain, and preserve unknown dimensions without claiming compliance.
