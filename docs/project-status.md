@@ -743,3 +743,7 @@ Record shower-seat controls only when a source explicitly describes or measures 
 ## Accessible pool-lift controls
 
 Record pool-lift controls only when a source explicitly describes or verifies the equipment. Capture control location and height, operating force, independent operation from deck and water, seat and restraint details, transfer space, weight capacity, staff-assistance rules, evidence type, and observation date separately. Do not infer usability from the presence of a lift alone, and preserve unknown maintenance or availability status.
+
+## Accessible vending-machine evidence
+
+Record an accessible vending machine only when a source explicitly describes or measures the unit. Capture product-selection and payment-control height, display readability, tactile or audio guidance, operating force, clear floor space, delivery-slot reach, payment methods, evidence type, and observation date separately. Do not infer accessibility from contactless payment alone, and preserve unknown stock or assistance requirements.
