@@ -731,3 +731,7 @@ Record a quiet or sensory-rest room only when a source explicitly describes a de
 ## Accessible-locker evidence
 
 Record an accessible locker only when a source explicitly describes or measures the unit. Capture control and handle height, operating force, clear floor space, knee clearance where applicable, key or digital access method, aisle width, location, evidence type, and observation date separately. Do not infer accessibility from a lower locker alone, and preserve unknown reach, privacy, and assistance requirements.
+
+## Wheelchair-scale evidence
+
+Record a wheelchair-accessible scale only when a source explicitly describes or measures the equipment. Capture platform dimensions, weight capacity, flush or ramped approach, display and control height, unit precision, location, assistance requirements, evidence type, and observation date separately. Do not infer accessibility from a standard floor scale, and preserve unknown calibration or compatibility details without claiming clinical suitability.
