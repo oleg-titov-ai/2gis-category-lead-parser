@@ -727,3 +727,7 @@ Record a hearing loop at a service counter only when a source explicitly confirm
 ## Quiet-room evidence
 
 Record a quiet or sensory-rest room only when a source explicitly describes a designated space. Capture location, step-free route, booking or access rules, occupancy, lighting and sound controls, seating, supervision requirements, operating hours, evidence type, and observation date separately. Do not infer availability from a generally quiet area, prayer room, or first-aid room, and preserve unknown suitability details.
+
+## Accessible-locker evidence
+
+Record an accessible locker only when a source explicitly describes or measures the unit. Capture control and handle height, operating force, clear floor space, knee clearance where applicable, key or digital access method, aisle width, location, evidence type, and observation date separately. Do not infer accessibility from a lower locker alone, and preserve unknown reach, privacy, and assistance requirements.
