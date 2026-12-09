@@ -739,3 +739,7 @@ Record a wheelchair-accessible scale only when a source explicitly describes or 
 ## Accessible shower-seat controls
 
 Record shower-seat controls only when a source explicitly describes or measures the feature. Capture seat type and height, folding force, reachable latch or support controls, clear transfer space, grab-rail relationship, weight capacity where stated, evidence type, and observation date separately. Do not infer independent usability from the presence of a seat alone, and preserve unknown maintenance or assistance requirements.
+
+## Accessible pool-lift controls
+
+Record pool-lift controls only when a source explicitly describes or verifies the equipment. Capture control location and height, operating force, independent operation from deck and water, seat and restraint details, transfer space, weight capacity, staff-assistance rules, evidence type, and observation date separately. Do not infer usability from the presence of a lift alone, and preserve unknown maintenance or availability status.
