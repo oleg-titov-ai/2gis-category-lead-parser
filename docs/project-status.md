@@ -735,3 +735,7 @@ Record an accessible locker only when a source explicitly describes or measures 
 ## Wheelchair-scale evidence
 
 Record a wheelchair-accessible scale only when a source explicitly describes or measures the equipment. Capture platform dimensions, weight capacity, flush or ramped approach, display and control height, unit precision, location, assistance requirements, evidence type, and observation date separately. Do not infer accessibility from a standard floor scale, and preserve unknown calibration or compatibility details without claiming clinical suitability.
+
+## Accessible shower-seat controls
+
+Record shower-seat controls only when a source explicitly describes or measures the feature. Capture seat type and height, folding force, reachable latch or support controls, clear transfer space, grab-rail relationship, weight capacity where stated, evidence type, and observation date separately. Do not infer independent usability from the presence of a seat alone, and preserve unknown maintenance or assistance requirements.
