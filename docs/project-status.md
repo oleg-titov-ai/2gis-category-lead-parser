@@ -755,3 +755,7 @@ Record an accessible entrance intercom only when a source explicitly describes o
 ## Accessible checkout-counter evidence
 
 Record an accessible checkout or payment counter only when a source explicitly describes it. Capture counter height, clear knee space, approach width, reachable payment terminal and receipt controls, queue route, staff-assistance conditions, evidence type, and observation date separately. Do not infer accessibility from a generic service desk, self-checkout icon, category, photo, or review, and preserve unknown fields without claiming compliance.
+
+## Platform-gap evidence
+
+Record a boarding platform gap or step only when a source explicitly describes the measured or stated condition. Capture transport mode, stop or platform location, horizontal gap, vertical step, boarding-aid availability, operating conditions, evidence type, and observation date separately. Do not infer level boarding from vehicle type, route category, accessibility icons, photos, or reviews, and preserve unknown or variable measurements without claiming compliance.
