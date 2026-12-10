@@ -747,3 +747,7 @@ Record pool-lift controls only when a source explicitly describes or verifies th
 ## Accessible vending-machine evidence
 
 Record an accessible vending machine only when a source explicitly describes or measures the unit. Capture product-selection and payment-control height, display readability, tactile or audio guidance, operating force, clear floor space, delivery-slot reach, payment methods, evidence type, and observation date separately. Do not infer accessibility from contactless payment alone, and preserve unknown stock or assistance requirements.
+
+## Accessible-intercom evidence
+
+Record an accessible entrance intercom only when a source explicitly describes or measures the unit. Capture control height, tactile markings, visual and audible call status, two-way communication, camera or privacy behavior, clear approach space, operating hours, evidence type, and observation date separately. Do not infer accessibility from the presence of a call button alone, and preserve unknown assistance procedures.
