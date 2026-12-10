@@ -751,3 +751,7 @@ Record an accessible vending machine only when a source explicitly describes or 
 ## Accessible-intercom evidence
 
 Record an accessible entrance intercom only when a source explicitly describes or measures the unit. Capture control height, tactile markings, visual and audible call status, two-way communication, camera or privacy behavior, clear approach space, operating hours, evidence type, and observation date separately. Do not infer accessibility from the presence of a call button alone, and preserve unknown assistance procedures.
+
+## Accessible checkout-counter evidence
+
+Record an accessible checkout or payment counter only when a source explicitly describes it. Capture counter height, clear knee space, approach width, reachable payment terminal and receipt controls, queue route, staff-assistance conditions, evidence type, and observation date separately. Do not infer accessibility from a generic service desk, self-checkout icon, category, photo, or review, and preserve unknown fields without claiming compliance.
