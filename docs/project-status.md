@@ -763,3 +763,7 @@ Record a boarding platform gap or step only when a source explicitly describes t
 ## Boarding-ramp slope evidence
 
 Record a boarding-ramp slope only when a source explicitly states a measurement or documents the deployed ramp and operating conditions. Capture transport mode, stop or entrance location, slope or rise and run, ramp type, clear width, edge protection, assistance requirements, evidence type, and observation date separately. Do not infer usability from an accessibility icon, vehicle type, generic ramp mention, photo, or review, and preserve unknown or variable conditions without claiming compliance.
+
+## Curb-drainage evidence
+
+Record drainage conditions at a curb crossing only when a source explicitly describes the gutter, channel, grate, ponding, or other obstruction. Capture crossing location, drainage feature, opening dimensions where stated, surface condition, clear route width, evidence type, weather context, and observation date separately. Do not infer safety from curb-ramp presence, category, map imagery, photos, or reviews, and preserve unknown or seasonal conditions without claiming compliance.
