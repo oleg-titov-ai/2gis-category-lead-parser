@@ -775,3 +775,7 @@ Record visual or tactile contrast for a detectable warning surface only when a s
 ## Snow-clearance evidence
 
 Record snow or ice clearance only when a source explicitly describes the maintained route, responsible operator, service frequency, or recent observed condition. Capture entrance or path location, treatment method, operating window, weather context, evidence type, observation date, and temporary restrictions separately. Do not infer winter accessibility from category, general maintenance claims, maps, photos, or reviews, and preserve seasonal or unknown conditions without claiming continuous availability.
+
+## De-icing-material evidence
+
+Record salt, grit, heated surfaces, or other de-icing treatment only when a source explicitly describes the material, method, route, or service condition. Capture entrance or path location, treatment type, application schedule, responsible operator, weather context, evidence type, observation date, and temporary restrictions separately. Do not infer winter safety or accessibility from category, general maintenance claims, maps, photos, or reviews, and preserve unknown effectiveness without claiming continuous availability.
