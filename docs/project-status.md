@@ -771,3 +771,7 @@ Record drainage conditions at a curb crossing only when a source explicitly desc
 ## Tactile warning-surface contrast evidence
 
 Record visual or tactile contrast for a detectable warning surface only when a source explicitly describes the colors, luminance relationship, texture, or measured contrast. Capture warning type, location, adjacent surface, stated contrast method, lighting conditions, evidence type, and observation date separately. Do not infer contrast from category, accessibility icons, edited photos, maps, or reviews, and preserve unknown or variable conditions without claiming compliance.
+
+## Snow-clearance evidence
+
+Record snow or ice clearance only when a source explicitly describes the maintained route, responsible operator, service frequency, or recent observed condition. Capture entrance or path location, treatment method, operating window, weather context, evidence type, observation date, and temporary restrictions separately. Do not infer winter accessibility from category, general maintenance claims, maps, photos, or reviews, and preserve seasonal or unknown conditions without claiming continuous availability.
