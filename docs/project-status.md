@@ -767,3 +767,7 @@ Record a boarding-ramp slope only when a source explicitly states a measurement 
 ## Curb-drainage evidence
 
 Record drainage conditions at a curb crossing only when a source explicitly describes the gutter, channel, grate, ponding, or other obstruction. Capture crossing location, drainage feature, opening dimensions where stated, surface condition, clear route width, evidence type, weather context, and observation date separately. Do not infer safety from curb-ramp presence, category, map imagery, photos, or reviews, and preserve unknown or seasonal conditions without claiming compliance.
+
+## Tactile warning-surface contrast evidence
+
+Record visual or tactile contrast for a detectable warning surface only when a source explicitly describes the colors, luminance relationship, texture, or measured contrast. Capture warning type, location, adjacent surface, stated contrast method, lighting conditions, evidence type, and observation date separately. Do not infer contrast from category, accessibility icons, edited photos, maps, or reviews, and preserve unknown or variable conditions without claiming compliance.
