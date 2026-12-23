@@ -148,6 +148,7 @@ Export CSV + terminal report
 - [Enrichment Strategy](docs/enrichment-strategy.md)
 - [Roadmap](docs/roadmap.md)
 - [Setup Checklist](docs/setup-checklist.md)
+- [Offline Tests](docs/testing.md)
 - [Security](docs/security.md)
 - [Legal Notes](docs/legal-notes.md)
 
