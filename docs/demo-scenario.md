@@ -102,8 +102,10 @@ psql -d lead_parser_demo_db \
 
 Recommended screenshots:
 
-1. terminal live parser run;
-2. terminal enrichment queue;
-3. PostgreSQL tables in a database client;
+1. terminal parser run using the command in section 3 with `--demo` enabled and `--limit 3` instead of `--limit 30` (keep `--save-db`);
+2. enrichment queue containing only synthetic company records, or an empty queue when enrichment is disabled;
+3. isolated demo PostgreSQL tables in a database client;
 4. README page on GitHub;
-5. CSV export folder.
+5. CSV export folder containing synthetic exports only.
+
+For this public walkthrough, confirm `POSTGRES_DB` targets the isolated demo database, use `ENRICHMENT_ENABLED=false` to avoid website requests, and keep `EXPORT_CSV=true` if showing a CSV. Do not mix live collection results into the demo database.
