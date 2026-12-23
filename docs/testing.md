@@ -13,11 +13,13 @@ Covered scenarios:
 
 ## Run Tests
 
-From the repository root:
+From the repository root, with the dependencies in [`requirements.txt`](../requirements.txt) already installed in your local Python environment:
 
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+The test command itself needs no API key or database connection. Dependency installation is a separate setup step and may require network access.
 
 Expected result:
 
