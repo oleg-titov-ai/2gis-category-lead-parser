@@ -21,7 +21,7 @@ python3 -m unittest discover -s tests -v
 
 The test command itself needs no API key or database connection. Dependency installation is a separate setup step and may require network access.
 
-Expected result:
+Example output (the test count and names may change as coverage grows):
 
 ```text
 test_company_lead_to_dict_contains_expected_fields ... ok
@@ -29,6 +29,8 @@ test_demo_mode_respects_limit ... ok
 test_live_collection_removes_duplicate_company_ids ... ok
 test_live_mode_rejects_limit_above_mvp_cap ... ok
 ```
+
+Treat the run as successful only when discovery finds the expected tests, the test runner reports `OK`, and the command exits with status 0. An empty test run is not evidence that parser behavior passed.
 
 ## Why the Tests Are Offline
 
