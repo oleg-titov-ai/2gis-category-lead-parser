@@ -65,10 +65,14 @@
 
 ## Database Setup
 
+For local demo setup, create an isolated `lead_parser_demo_db` database and confirm the local `POSTGRES_HOST`, `POSTGRES_PORT`, `POSTGRES_DB`, and `POSTGRES_USER` settings point to it. The parser constructs its connection URL from these values rather than reading `DATABASE_URL`.
+
 ```bash
-psql "$DATABASE_URL" -f sql/001_schema.sql
-psql "$DATABASE_URL" -f sql/002_demo_data.sql
+psql -d lead_parser_demo_db -v ON_ERROR_STOP=1 -f sql/001_schema.sql
+psql -d lead_parser_demo_db -v ON_ERROR_STOP=1 -f sql/002_demo_data.sql
 ```
+
+The commands assume the local PostgreSQL connection defaults match the demo environment; specify the appropriate local host, port, and role if needed. Never load the demo seed into a production database.
 
 - [ ] Confirm a test backup can be restored before using non-demo data.
 
