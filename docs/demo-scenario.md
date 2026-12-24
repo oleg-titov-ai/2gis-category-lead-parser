@@ -24,10 +24,10 @@ Example city:
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env
+test -e .env || cp .env.example .env
 ```
 
-Fill `.env` locally. Never commit real secrets.
+Fill `.env` locally. Keep any existing local configuration intact; never commit real secrets.
 
 ## 2. Prepare PostgreSQL
 
@@ -49,7 +49,7 @@ ENRICHMENT_ENABLED=false EXPORT_CSV=true python src/main.py \
   --save-db
 ```
 
-The checked-in demo collector returns up to three synthetic companies. Database insert and duplicate counts depend on prior runs; the enrichment queue may be empty when enrichment is disabled. A live collection is a separate workflow and is not required for this portfolio scenario.
+The checked-in demo collector returns up to three synthetic companies. Database insert and duplicate counts depend on prior runs. Disabling enrichment prevents website requests but still prepares search hints, which are saved when `--save-db` is used. A live collection is a separate workflow and is not required for this portfolio scenario.
 
 ## 4. Show Enrichment Queue
 
@@ -57,14 +57,14 @@ The checked-in demo collector returns up to three synthetic companies. Database 
 python src/main.py --show-enrichment-queue --limit 5
 ```
 
-Expected output:
+Illustrative output for a synthetic record (the database-assigned ID varies; the 2GIS link is blank for demo-source records):
 
 ```text
 company_id: 33
-company_name: Example Company
+company_name: Demo Metal Works
 google: https://www.google.com/search?q=...
 yandex: https://yandex.ru/search/?text=...
-2gis: https://2gis.ru/search/.../firm/...
+2gis:
 ```
 
 ## 5. Add Verified Contact
@@ -100,7 +100,7 @@ psql -d lead_parser_demo_db \
 Recommended screenshots:
 
 1. terminal synthetic parser run using the command in section 3;
-2. enrichment queue containing only synthetic company records, or an empty queue when enrichment is disabled;
+2. enrichment queue containing synthetic search hints only;
 3. isolated demo PostgreSQL tables in a database client;
 4. README page on GitHub;
 5. CSV export folder containing synthetic exports only.
