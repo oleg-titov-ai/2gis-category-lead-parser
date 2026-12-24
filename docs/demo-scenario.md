@@ -36,25 +36,20 @@ createdb lead_parser_demo_db
 psql -d lead_parser_demo_db < sql/001_schema.sql
 ```
 
-## 3. Run Live Parser
+## 3. Run Synthetic Demo Parser
+
+Confirm `POSTGRES_DB` is the isolated demo database, then run:
 
 ```bash
-python src/main.py \
+ENRICHMENT_ENABLED=false EXPORT_CSV=true python src/main.py \
   --city "Москва" \
   --category "Металлообработка" \
-  --limit 30 \
+  --limit 3 \
+  --demo \
   --save-db
 ```
 
-Expected output:
-
-```text
-Parsing finished
-Found: 30
-Database save:
-DB new: 30
-DB enrichment sources: 120
-```
+The checked-in demo collector returns up to three synthetic companies. Database insert and duplicate counts depend on prior runs; the enrichment queue may be empty when enrichment is disabled. A live collection is a separate workflow and is not required for this portfolio scenario.
 
 ## 4. Show Enrichment Queue
 
@@ -73,6 +68,8 @@ yandex: https://yandex.ru/search/?text=...
 ```
 
 ## 5. Add Verified Contact
+
+Optional synthetic demonstration only: use a company ID that belongs to a demo record in the isolated database, replacing the example ID below. Skip this step if no such record exists.
 
 ```bash
 python src/main.py \
@@ -102,7 +99,7 @@ psql -d lead_parser_demo_db \
 
 Recommended screenshots:
 
-1. terminal parser run using the command in section 3 with `--demo` enabled and `--limit 3` instead of `--limit 30` (keep `--save-db`);
+1. terminal synthetic parser run using the command in section 3;
 2. enrichment queue containing only synthetic company records, or an empty queue when enrichment is disabled;
 3. isolated demo PostgreSQL tables in a database client;
 4. README page on GitHub;
