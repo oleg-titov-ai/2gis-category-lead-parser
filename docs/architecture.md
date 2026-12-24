@@ -3,19 +3,15 @@
 ```text
 CLI input: city + category + limit
         ↓
-Create parser job
-        ↓
 2GIS collector / demo collector
         ↓
-Normalize company data
+Normalize records and deduplicate live results by source company ID
         ↓
-Deduplicate by source + source_company_id or name + city + address
+Prepare enrichment hints / optional website lookup
         ↓
-Save companies and contacts to PostgreSQL
+If --save-db: create job, upsert companies, save enrichment sources, finish job
         ↓
-Open-source enrichment
-        ↓
-CSV export
+If CSV export enabled: export results
         ↓
 Final terminal report
 ```
@@ -39,9 +35,7 @@ Stores allowed categories in `src/categories.py`.
 
 ### 2GIS Collector
 
-For the public repository this is a safe demo collector skeleton.
-
-For production usage, connect an allowed data source or official API locally.
+The [collector](../src/parser_2gis.py) includes synthetic demo fixtures and an official 2GIS Catalog API path using a locally supplied key. Use `--demo` for the synthetic collector; set `ENRICHMENT_ENABLED=false` and omit `--save-db` for a network-free collection walkthrough.
 
 ### Database
 
@@ -51,6 +45,8 @@ PostgreSQL stores:
 - companies;
 - contacts;
 - enrichment sources.
+
+Database writes are optional (`--save-db`). The current company upsert uses `(source, source_company_id)`; manually verified contact records are added separately via `--add-contact`.
 
 ### Enrichment
 
@@ -71,3 +67,5 @@ The report shows:
 - companies with email;
 - enriched companies;
 - CSV path.
+
+The main terminal summary describes this run's collected records. With `--save-db`, the separate `Database save` section reports new and existing database records; the main summary's `New` and `Duplicates` fields are not database reconciliation counts.
