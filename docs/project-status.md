@@ -1,10 +1,10 @@
 # Project Status
 
-_Last updated: 2026-09-27_
+_Implementation summary reviewed: 2026-12-25; the maintenance backlog remains proposed work._
 
 ## Current State
 
-The MVP is functional and portfolio-ready.
+The repository contains an MVP with synthetic collection, optional live API integration, and optional persistence. The following scope describes the checked-in implementation, not a verified production deployment.
 
 Implemented:
 
@@ -19,9 +19,7 @@ Implemented:
 - terminal reports;
 - setup, security, architecture, and demo documentation.
 
-CSV export keeps canonical source values separate from spreadsheet-safety formatting so deduplication remains stable while spreadsheet output stays safe to review.
-
-A small export regression fixture should cover formula-like text and URL identity together, ensuring spreadsheet escaping cannot affect canonical deduplication keys.
+The current [CSV exporter](../src/exporter.py) writes source text through `csv.DictWriter` without spreadsheet-formula escaping, uses company names to associate enrichment entries, and overwrites the selected output path. Use a fresh demo-only path and review untrusted fields before opening a live export in a spreadsheet. Formula escaping and stable source-ID-based enrichment association remain future regression criteria, not verified guarantees.
 
 ## What Is Working
 
@@ -34,13 +32,11 @@ city + category
       ↓
 normalization and duplicate checks
       ↓
-PostgreSQL
+enrichment hints / optional website lookup
       ↓
-enrichment queue
+optional PostgreSQL persistence
       ↓
-manual contact verification
-      ↓
-CSV export
+optional CSV export
 ```
 
 ## Current Limitation
