@@ -6,9 +6,9 @@ This is intentional: public company cards and verified contacts have different r
 
 ## Current MVP Enrichment
 
-The current repository version does not scrape search engine result pages.
+The current repository version does not scrape search engine result pages. [`src/enrich.py`](../src/enrich.py) prepares search links and, when enrichment is enabled and a company website is available, attempts to extract the first email-like string from the page. A failed HTTP request or missing email leaves the record unenriched; a match is not proof of contact ownership.
 
-Instead, it prepares an enrichment queue:
+The queue supports later verification:
 
 ```text
 company name + city + address
@@ -64,7 +64,9 @@ Low confidence. Do not treat as verified contacts.
 
 ## Verification Model
 
-Contacts are stored in `company_contacts` with:
+Search hints and website lookup results may be exported or saved as enrichment sources. They are not automatically inserted as verified rows in `company_contacts`. Use the separate manual contact workflow only after reviewing the source.
+
+Contacts in `company_contacts` have:
 
 ```text
 is_verified = true/false
@@ -89,5 +91,7 @@ Possible production enrichment providers:
 - CRM integration.
 
 ## Local Experiments
+
+For synthetic demos, set `ENRICHMENT_ENABLED=false` to prevent website requests while still preparing search-link hints. See the [demo scenario](demo-scenario.md).
 
 Local scripts may be used for private experiments with public web pages, but they should not be part of the public portfolio repository unless they are stable, permitted, and documented.
