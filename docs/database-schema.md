@@ -6,7 +6,7 @@ This project uses PostgreSQL as a small lead-research database.
 
 ### `parser_jobs`
 
-Stores each parser run.
+Stores each parser run for which `--save-db` is enabled. Collection-only or CSV-only runs do not create a parser job.
 
 | Column | Purpose |
 |---|---|
@@ -23,13 +23,15 @@ Stores each parser run.
 
 ### `companies`
 
-Stores normalized company cards collected from 2GIS.
+Stores normalized company cards from either the synthetic collector or 2GIS.
 
 Deduplication is based on:
 
 ```text
 source + source_company_id
 ```
+
+The [schema](../sql/001_schema.sql) enforces this key for non-null source IDs; there is no separate uniqueness constraint on name, city, and address. The collector supplies source IDs for its records.
 
 Important fields:
 
@@ -67,7 +69,7 @@ company_id + contact_type + value
 
 ### `enrichment_sources`
 
-Stores enrichment hints and source links for manual or API-based research.
+Stores enrichment hints and source links for manual or API-based research. Unlike `companies` and `job_companies`, this table has no unique constraint across its source fields; rerunning the demo can append additional hint rows. Its row count is not a count of unique companies or verified contacts.
 
 Examples:
 
@@ -83,7 +85,7 @@ search_query
 
 Many-to-many link between parser jobs and companies.
 
-This allows seeing which companies were returned in each run.
+This allows seeing which companies were returned in each run. The `(job_id, company_id)` key prevents duplicate links within one job, while `is_new` records whether the company was inserted during that job.
 
 ## Useful Checks
 
