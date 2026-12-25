@@ -78,9 +78,15 @@ The commands assume the local PostgreSQL connection defaults match the demo envi
 
 ## Demo Run
 
+Run from the repository root in a configured Python environment. For an offline smoke check, explicitly disable website enrichment and write to a new temporary directory:
+
 ```bash
-python src/main.py --city "Москва" --category "Металлообработка" --limit 10 --demo
+demo_dir=$(mktemp -d) &&
+ENRICHMENT_ENABLED=false EXPORT_CSV=true EXPORT_PATH="$demo_dir/leads.csv" \
+  python src/main.py --city "Москва" --category "Металлообработка" --limit 3 --demo
 ```
+
+This selects demo fixtures without live collection or website requests. Leave `--save-db` absent to avoid database writes. Inspect the CSV in the temporary directory; no existing export should be overwritten.
 
 ## Before Public Release
 
