@@ -160,10 +160,9 @@ Export CSV + terminal report
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env
 ```
 
-Put your real 2GIS API key into `.env` locally only:
+The offline demo below does not require an API key or a running PostgreSQL server. For optional live mode, copy `.env.example` to `.env` only if a local `.env` does not already exist. Put your real 2GIS API key into `.env` locally only:
 
 ```text
 DGIS_API_KEY=YOUR_LOCAL_2GIS_API_KEY
@@ -175,7 +174,7 @@ Never commit `.env`.
 
 ## PostgreSQL Setup
 
-Create local database:
+For optional database-backed runs, create an isolated local database:
 
 ```bash
 createdb lead_parser_demo_db
@@ -187,8 +186,12 @@ psql -d lead_parser_demo_db < sql/001_schema.sql
 ## Demo Run
 
 ```bash
-python src/main.py --city "Москва" --category "Металлообработка" --limit 3 --demo
+demo_dir=$(mktemp -d) &&
+ENRICHMENT_ENABLED=false EXPORT_CSV=true EXPORT_PATH="$demo_dir/leads.csv" \
+  python src/main.py --city "Москва" --category "Металлообработка" --limit 3 --demo
 ```
+
+This selects synthetic fixtures, skips website requests, and writes the CSV to a fresh temporary directory without saving to PostgreSQL. See the [setup checklist](docs/setup-checklist.md#demo-run) for the isolated demo verification.
 
 ---
 
