@@ -66,6 +66,8 @@ Low confidence. Do not treat as verified contacts.
 
 Search hints and website lookup results may be exported or saved as enrichment sources. They are not automatically inserted as verified rows in `company_contacts`. Use the separate manual contact workflow only after reviewing the source.
 
+The current [`save_enrichment_sources`](../src/db.py) appends source rows without deduplication, and the queue groups by company and selects URLs with `MAX`, not by most recent collection time. Repeated database-backed runs can therefore add duplicate hints even when a company is deduplicated. A missing 2GIS URL may still have a text-only source row. Do not treat the number of source rows or the displayed queue link as proof of unique, fresh or verified contacts.
+
 Contacts in `company_contacts` have:
 
 ```text
