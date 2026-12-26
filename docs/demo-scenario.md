@@ -33,15 +33,16 @@ Fill `.env` locally. Keep any existing local configuration intact; never commit 
 
 ```bash
 createdb lead_parser_demo_db
-psql -d lead_parser_demo_db < sql/001_schema.sql
+psql -d lead_parser_demo_db -v ON_ERROR_STOP=1 -f sql/001_schema.sql
 ```
 
 ## 3. Run Synthetic Demo Parser
 
-Confirm `POSTGRES_DB` is the isolated demo database, then run:
+Confirm the effective `POSTGRES_HOST`, `POSTGRES_PORT`, `POSTGRES_USER`, and `POSTGRES_DB` point to the same isolated demo instance used by `psql`. The parser constructs its connection URL from those settings. Run with a fresh export path to avoid replacing an existing CSV:
 
 ```bash
-ENRICHMENT_ENABLED=false EXPORT_CSV=true python src/main.py \
+demo_dir=$(mktemp -d) &&
+ENRICHMENT_ENABLED=false EXPORT_CSV=true EXPORT_PATH="$demo_dir/leads.csv" python src/main.py \
   --city "Москва" \
   --category "Металлообработка" \
   --limit 3 \
@@ -105,4 +106,4 @@ Recommended screenshots:
 4. README page on GitHub;
 5. CSV export folder containing synthetic exports only.
 
-For this public walkthrough, confirm `POSTGRES_DB` targets the isolated demo database, use `ENRICHMENT_ENABLED=false` to avoid website requests, and keep `EXPORT_CSV=true` if showing a CSV. Do not mix live collection results into the demo database.
+For this public walkthrough, confirm `POSTGRES_DB` targets the isolated demo database, use `ENRICHMENT_ENABLED=false` to avoid website requests, and keep `EXPORT_CSV=true` if showing a CSV. Do not mix live collection results into the demo database. The enrichment queue and manual contact commands use the configured database without filtering records to demo source, so reconfirm the target before using sections 4–6.
