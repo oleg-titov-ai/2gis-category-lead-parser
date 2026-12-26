@@ -34,6 +34,8 @@ Treat the run as successful only when discovery finds the expected tests, the te
 
 ## Why the Tests Are Offline
 
+The four current tests are in [`tests/test_parser_2gis.py`](../tests/test_parser_2gis.py). The duplicate-ID test patches `requests.get` and stubs `_fetch_company_details`, asserting that the two unique records came from one mocked list request. It does not exercise the details endpoint or verify live API response formats. The limit test checks rejection above 30; the current tests do not test CSV export or database persistence.
+
 The tests mock external API calls so that they are:
 
 - reproducible;
