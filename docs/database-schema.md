@@ -51,7 +51,7 @@ Important fields:
 
 ### `company_contacts`
 
-Stores manually or externally verified contacts.
+Stores contact records and a verification marker. The current [`--add-contact`](../src/main.py) command sets `is_verified=true` based on the operator's action; it does not independently confirm contact ownership, validate the value, or restrict `contact_type` to the suggested labels. Review the source and verify the contact manually before recording it; use only synthetic values in the demo.
 
 | Column | Purpose |
 |---|---|
@@ -59,7 +59,7 @@ Stores manually or externally verified contacts.
 | `contact_type` | `phone`, `website`, or `email` |
 | `value` | Contact value |
 | `source_url` | Where the contact was found |
-| `is_verified` | Whether a human confirmed the contact |
+| `is_verified` | Stored verification marker (not automated proof) |
 
 Unique constraint:
 
