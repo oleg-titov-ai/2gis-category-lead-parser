@@ -6,7 +6,7 @@ This is intentional: public company cards and verified contacts have different r
 
 ## Current MVP Enrichment
 
-The current repository version does not scrape search engine result pages. [`src/enrich.py`](../src/enrich.py) prepares search links and, when enrichment is enabled and a company website is available, attempts to extract the first email-like string from the page. A failed HTTP request or missing email leaves the record unenriched; a match is not proof of contact ownership.
+The current repository version does not scrape search engine result pages. [`src/enrich.py`](../src/enrich.py) prepares search links and, when enrichment is enabled and a company website is available, attempts to extract the first email-like string from the page. A failed HTTP request or missing email leaves the record unenriched; a match is not proof of contact ownership. The current extractor searches parsed page text rather than `mailto:` link attributes, and records the originally supplied website as `source_url`, not necessarily the final redirect destination. Verify the actual source separately before recording a contact; use mocked page responses to test these cases without querying real websites.
 
 The queue supports later verification:
 
