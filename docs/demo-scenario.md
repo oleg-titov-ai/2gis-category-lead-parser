@@ -50,7 +50,7 @@ ENRICHMENT_ENABLED=false EXPORT_CSV=true EXPORT_PATH="$demo_dir/leads.csv" pytho
   --save-db
 ```
 
-The checked-in demo collector returns up to three synthetic companies. Database insert and duplicate counts depend on prior runs. Disabling enrichment prevents website requests but still prepares search hints, which are saved when `--save-db` is used. A live collection is a separate workflow and is not required for this portfolio scenario.
+The checked-in demo collector returns up to three synthetic companies. Database insert and duplicate counts depend on prior runs. The collector uses the same three `DEMO_COMPANY_*` identifiers across cities and categories, so changing a demo search can update the existing company rows rather than create a separate fixture set. To compare independent scenarios, use separate isolated demo databases; for a repeatability check, keep city, category and limit unchanged and distinguish new from duplicate counts. Disabling enrichment prevents website requests but still prepares search hints, which are saved when `--save-db` is used. A live collection is a separate workflow and is not required for this portfolio scenario.
 
 ## 4. Show Enrichment Queue
 
