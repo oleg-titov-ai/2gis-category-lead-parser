@@ -19,6 +19,8 @@ From the repository root, with the dependencies in [`requirements.txt`](../requi
 python3 -m unittest discover -s tests -v
 ```
 
+For local reproduction of CI, prefer Python 3.12, the version configured by the [Tests workflow](../.github/workflows/tests.yml), and record the actual interpreter version (`python3 --version`) with the test result. A local pass on a different Python version is useful but does not establish the CI result for the same commit; see [CI notes](ci.md).
+
 The test command itself needs no API key or database connection. Dependency installation is a separate setup step and may require network access.
 
 Example output (the test count and names may change as coverage grows):
