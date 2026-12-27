@@ -89,6 +89,8 @@ This allows seeing which companies were returned in each run. The `(job_id, comp
 
 ## Useful Checks
 
+Run these read-only checks only against an isolated synthetic `lead_parser_demo_db`. The first counts all rows in that database; it is not partitioned by source. The second reports contact counts for demo companies without displaying contact values or source URLs.
+
 ```bash
 psql -d lead_parser_demo_db \
   -c "SELECT 'companies' AS table_name, COUNT(*) FROM companies
@@ -104,8 +106,10 @@ psql -d lead_parser_demo_db \
 
 ```bash
 psql -d lead_parser_demo_db \
-  -c "SELECT c.id, c.name, cc.contact_type, cc.value, cc.source_url, cc.is_verified
+  -c "SELECT cc.contact_type, cc.is_verified, COUNT(*) AS contact_count
       FROM company_contacts cc
       JOIN companies c ON c.id = cc.company_id
-      ORDER BY cc.id DESC;"
+      WHERE c.source = 'demo'
+      GROUP BY cc.contact_type, cc.is_verified
+      ORDER BY cc.contact_type, cc.is_verified;"
 ```
