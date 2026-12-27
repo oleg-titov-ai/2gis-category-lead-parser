@@ -1,5 +1,7 @@
 # Useful SQL Queries
 
+Run these read-only queries against the isolated database described in the [demo scenario](../docs/demo-scenario.md). The company and contact examples are limited to `source = 'demo'`; job summaries are not source-filtered because `parser_jobs` has no source column. Do not capture live contact values, private exports, or unrelated job records for the portfolio.
+
 ## Latest Jobs
 
 ```sql
@@ -22,7 +24,8 @@ SELECT
     rating,
     reviews_count
 FROM companies
-WHERE city = 'Москва'
+WHERE source = 'demo'
+  AND city = 'Москва'
   AND category = 'Металлообработка'
 ORDER BY created_at DESC;
 ```
@@ -38,6 +41,7 @@ SELECT
     cc.is_verified
 FROM company_contacts cc
 JOIN companies c ON c.id = cc.company_id
+WHERE c.source = 'demo'
 ORDER BY cc.created_at DESC;
 ```
 
