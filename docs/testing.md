@@ -55,7 +55,7 @@ Recommended next tests:
 2. PostgreSQL integration test for detecting an existing company;
 3. enrichment-source persistence tests;
 4. CSV export tests;
-5. CLI argument validation;
+5. CLI argument validation for the collection path: accept positive limits from 1 to 30 and reject zero or negative values; currently `args.limit or config.default_limit` makes an explicit zero fall back to the default, and the CLI checks only the upper bound;
 6. malformed API response handling;
 7. retry and timeout behavior.
 
