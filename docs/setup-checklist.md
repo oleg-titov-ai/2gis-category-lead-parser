@@ -88,6 +88,8 @@ ENRICHMENT_ENABLED=false EXPORT_CSV=true EXPORT_PATH="$demo_dir/leads.csv" \
 
 This selects demo fixtures without live collection or website requests. Leave `--save-db` absent to avoid database writes. Inspect the CSV in the temporary directory; no existing export should be overwritten.
 
+The `make demo` shortcut supplies `--demo` but does not override enrichment or export configuration. For a terminal-only offline run using that shortcut, set `ENRICHMENT_ENABLED=false EXPORT_CSV=false make demo` so website lookups and CSV writes remain disabled.
+
 ## Before Public Release
 
 - [ ] Remove real exports.
