@@ -35,7 +35,7 @@ Stores allowed categories in `src/categories.py`.
 
 ### 2GIS Collector
 
-The [collector](../src/parser_2gis.py) includes synthetic demo fixtures and an official 2GIS Catalog API path using a locally supplied key. Use `--demo` for the synthetic collector; set `ENRICHMENT_ENABLED=false` and omit `--save-db` for a network-free collection walkthrough. Set `EXPORT_CSV=false` when no output file is needed. The current CLI chooses the synthetic collector when `--demo` is set or the configured key is the demo placeholder; `APP_ENV=demo` alone does not force that path. An explicit `--demo` is preferable for portfolio checks.
+The [collector](../src/parser_2gis.py) includes synthetic demo fixtures and an official 2GIS Catalog API path using a locally supplied key. Use `--demo` for the synthetic collector; set `ENRICHMENT_ENABLED=false` and omit `--save-db` for a network-free collection walkthrough. Set `EXPORT_CSV=false` when no output file is needed. The current CLI chooses the synthetic collector when `--demo` is set or the configured key is the demo placeholder; `APP_ENV=demo` alone does not force that path. An explicit `--demo` is preferable for portfolio checks. The live collector resolves cities against the `CITY_CENTERS` mapping (trimming whitespace and normalizing case) and rejects an unknown city before requesting catalog results. Synthetic collection does not exercise that location lookup, so a valid demo result does not establish support for that city in live mode.
 
 ### Database
 
