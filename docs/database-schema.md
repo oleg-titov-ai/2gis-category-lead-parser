@@ -85,7 +85,7 @@ search_query
 
 Many-to-many link between parser jobs and companies.
 
-This allows seeing which companies were returned in each run. The `(job_id, company_id)` key prevents duplicate links within one job, while `is_new` records whether the company was inserted during that job.
+This allows seeing which companies were returned in each run. The `(job_id, company_id)` key prevents duplicate links within one job, while `is_new` records whether the company was inserted during that job. The link refers to the current company row, not a historical snapshot of its fields. Deleting a job cascades to its links but leaves companies intact; deleting a company cascades to its links, contacts, and enrichment sources. Verify any cleanup or historical reporting assumptions using an isolated synthetic database.
 
 ## Useful Checks
 
