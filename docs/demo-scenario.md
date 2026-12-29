@@ -70,7 +70,7 @@ yandex: https://yandex.ru/search/?text=...
 
 ## 5. Add Verified Contact
 
-Optional synthetic demonstration only: use a company ID that belongs to a demo record in the isolated database, replacing the example ID below. Skip this step if no such record exists.
+Optional synthetic demonstration only: use a company ID that belongs to a demo record in the isolated database, replacing the example ID below. Skip this step if no such record exists. The `--add-contact` command records `is_verified=true` as an operator assertion; it does not independently validate the supplied contact or source URL. Use a synthetic value in this walkthrough and distinguish the stored flag from actual contact verification.
 
 ```bash
 python src/main.py \
