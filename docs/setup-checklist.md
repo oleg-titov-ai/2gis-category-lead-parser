@@ -23,7 +23,7 @@
 - [ ] Confirm CSV files end with a newline for consistent command-line processing.
 - [ ] Reopen a demo export using an explicit UTF-8 import setting and confirm no replacement characters appear.
 - [ ] Verify duplicate company IDs do not appear in a single CSV export.
-- [ ] Verify exported files use consistent LF line endings before automated import.
+- [ ] Verify CSV record separators match the target importer's requirements. The [current exporter](../src/exporter.py) uses the default Python `csv.DictWriter` dialect (CRLF record separators) with `newline=""`; LF-only output is not configured. Validate records with a CSV reader rather than counting physical lines, since fields may contain embedded newlines.
 - [ ] Confirm an unexpectedly large CSV export is reviewed before sharing or importing.
 - [ ] Confirm CSV headers contain no leading or trailing whitespace before import.
 - [ ] Confirm the CSV encoding is detected as UTF-8 before handing the file to an automated importer.
