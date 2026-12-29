@@ -94,6 +94,6 @@ Possible production enrichment providers:
 
 ## Local Experiments
 
-For synthetic demos, set `ENRICHMENT_ENABLED=false` to prevent website requests while still preparing search-link hints. See the [demo scenario](demo-scenario.md).
+For synthetic demos, set `ENRICHMENT_ENABLED=false` to prevent website requests while still preparing search-link hints. The offline result may still contain the supplied website as `source_url`, with `email=None` and `enriched=False`; it is source metadata, not evidence that the site was fetched or verified. See the [demo scenario](demo-scenario.md).
 
 Local scripts may be used for private experiments with public web pages, but they should not be part of the public portfolio repository unless they are stable, permitted, and documented.
