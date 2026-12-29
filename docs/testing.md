@@ -57,7 +57,7 @@ Recommended next tests:
 4. CSV export tests;
 5. CLI argument validation for the collection path: accept positive limits from 1 to 30 and reject zero or negative values; currently `args.limit or config.default_limit` makes an explicit zero fall back to the default, and the CLI checks only the upper bound;
 6. malformed API response handling;
-7. retry and timeout behavior.
+7. retry and timeout behavior, including the details-request stage: the current collector retains the base record after an HTTP error, but a timeout is not handled by that fallback. Mock both outcomes and define the desired partial-result behavior without contacting the live API.
 
 ## Security
 
