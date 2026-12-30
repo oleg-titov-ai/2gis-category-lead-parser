@@ -31,7 +31,7 @@ Deduplication is based on:
 source + source_company_id
 ```
 
-The [schema](../sql/001_schema.sql) enforces this key for non-null source IDs; there is no separate uniqueness constraint on name, city, and address. The collector supplies source IDs for its records.
+The [schema](../sql/001_schema.sql) enforces this key for non-null source IDs; there is no separate uniqueness constraint on name, city, and address. The collector supplies source IDs for its records. On conflict, [`save_companies_for_job`](../src/db.py) refreshes selected company fields, retains an existing phone or website when the incoming value is null, and does not update the stored latitude or longitude. A duplicate count therefore does not imply a complete replacement or a fully refreshed company card.
 
 Important fields:
 
