@@ -18,6 +18,8 @@ The [Tests workflow](../.github/workflows/tests.yml) runs the `unit-tests` job o
 python -m unittest discover -s tests -v
 ```
 
+The repository's `make test` target runs the same discovery command with `python3`. For comparison with CI, ensure both commands resolve to the intended Python 3.12 environment and record the actual interpreter version; a successful local run is not a recorded GitHub Actions result.
+
 ## Why CI Matters
 
 Continuous integration helps detect regressions before changes are merged. A successful run demonstrates the current offline unit-test scope on the configured Python runner, not live API or PostgreSQL integration. Dependency installation may use the network; the test suite itself uses demo fixtures and mocked API calls. Review the Actions result for the exact commit before reporting CI as passed.
