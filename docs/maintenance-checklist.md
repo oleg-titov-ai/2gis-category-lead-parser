@@ -16,7 +16,7 @@ Open one sample export with the documented delimiter settings to confirm commas 
 
 Run the same fixed input twice and compare normalized outputs to detect unexpected nondeterministic ordering or duplicate rows.
 
-Check one export for duplicate organization identifiers before publishing a portfolio sample.
+Check duplicate source organization identifiers before export: the [CSV writer](../src/exporter.py) does not include `source_company_id` in its output columns. The display name is not a unique identifier; compare the exported data-row count to the normalized collection instead of deduplicating the CSV by name alone.
 
 Confirm generated export filenames use a portable timestamp format without spaces or platform-specific characters.
 
