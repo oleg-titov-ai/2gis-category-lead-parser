@@ -46,7 +46,7 @@ PostgreSQL stores:
 - contacts;
 - enrichment sources.
 
-Database writes are optional (`--save-db`). The current company upsert uses `(source, source_company_id)`; manually verified contact records are added separately via `--add-contact`.
+Database writes are optional (`--save-db`). The current company upsert uses `(source, source_company_id)`; manually verified contact records are added separately via `--add-contact`. The CLI creates and finishes the database job in separate committed operations, with company and enrichment writes between them. An interrupted write phase can leave a `running` job with partial data; `finished` is set before CSV export, so it is not evidence that the file was exported successfully.
 
 ### Enrichment
 
