@@ -8,6 +8,8 @@ This is intentional: public company cards and verified contacts have different r
 
 The current repository version does not scrape search engine result pages. [`src/enrich.py`](../src/enrich.py) prepares search links and, when enrichment is enabled and a company website is available, attempts to extract the first email-like string from the page. A failed HTTP request or missing email leaves the record unenriched; a match is not proof of contact ownership. The current extractor searches parsed page text rather than `mailto:` link attributes, and records the originally supplied website as `source_url`, not necessarily the final redirect destination. Verify the actual source separately before recording a contact; use mocked page responses to test these cases without querying real websites.
 
+Search hints are generated even for companies with a website, including when website enrichment is disabled. Constructing the URLs does not issue a search request, but opening them sends the encoded company name, city and optional address to the selected search provider. Use only synthetic hints in public demos and distinguish unvisited links from verified sources. A 2GIS detail link is generated only for records with `source == "2gis"` and a non-empty source-company ID.
+
 The queue supports later verification:
 
 ```text
