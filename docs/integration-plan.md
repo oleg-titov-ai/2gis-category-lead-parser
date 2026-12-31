@@ -20,9 +20,11 @@ CRM / Telegram / email outreach queue
 
 ## Integration Options
 
-### 1. n8n Webhook
+The [current schema](../sql/001_schema.sql) stores companies, jobs, contacts and enrichment sources, but does not contain `lead_status` or a CRM delivery ledger. The webhook and polling options below are proposed extensions, not implemented integration paths. The current handoff is CSV or database inspection.
 
-The parser can send each new company to an n8n webhook after it is saved in PostgreSQL.
+### 1. n8n Webhook (Planned)
+
+A future adapter could send each new company to an n8n webhook after it is saved in PostgreSQL.
 
 Recommended payload:
 
@@ -40,7 +42,7 @@ Recommended payload:
 }
 ```
 
-### 2. PostgreSQL Polling
+### 2. PostgreSQL Polling (Planned)
 
 n8n can periodically query companies with status `NEW`, process them, and then change the status to `ENRICHING`, `VERIFIED`, or `CONTACTED`.
 
