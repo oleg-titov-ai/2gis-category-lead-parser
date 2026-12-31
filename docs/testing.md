@@ -56,8 +56,9 @@ Recommended next tests:
 3. enrichment-source persistence tests;
 4. CSV export tests;
 5. CLI argument validation for the collection path: accept positive limits from 1 to 30 and reject zero or negative values; currently `args.limit or config.default_limit` makes an explicit zero fall back to the default, and the CLI checks only the upper bound;
-6. malformed API response handling;
-7. retry and timeout behavior, including the details-request stage: the current collector retains the base record after an HTTP error, but a timeout is not handled by that fallback. Mock both outcomes and define the desired partial-result behavior without contacting the live API.
+6. CLI action selection: invoke `--list-categories`, `--show-enrichment-queue` and `--add-contact` separately. The current CLI checks them in that order and exits on the first match; it does not reject mixed action flags. `--demo` only changes the collection path, so mock database access for the queue and contact commands;
+7. malformed API response handling;
+8. retry and timeout behavior, including the details-request stage: the current collector retains the base record after an HTTP error, but a timeout is not handled by that fallback. Mock both outcomes and define the desired partial-result behavior without contacting the live API.
 
 ## Security
 
