@@ -36,7 +36,7 @@ Treat the run as successful only when discovery finds the expected tests, the te
 
 ## Why the Tests Are Offline
 
-The four current tests are in [`tests/test_parser_2gis.py`](../tests/test_parser_2gis.py). The duplicate-ID test patches `requests.get` and stubs `_fetch_company_details`, asserting that the two unique records came from one mocked list request. It does not exercise the details endpoint or verify live API response formats. The limit test checks rejection above 30; the current tests do not test CSV export or database persistence.
+The four current tests are in [`tests/test_parser_2gis.py`](../tests/test_parser_2gis.py). The duplicate-ID test patches `requests.get` and stubs `_fetch_company_details`, asserting that the two unique records came from one mocked list request. It does not exercise the details endpoint, verify live API response formats, or cover deduplication across multiple pages. The limit test checks rejection above 30; the current tests do not test CSV export or database persistence.
 
 The tests mock external API calls so that they are:
 
@@ -57,7 +57,7 @@ Recommended next tests:
 4. CSV export tests;
 5. CLI argument validation for the collection path: accept positive limits from 1 to 30 and reject zero or negative values; currently `args.limit or config.default_limit` makes an explicit zero fall back to the default, and the CLI checks only the upper bound;
 6. CLI action selection: invoke `--list-categories`, `--show-enrichment-queue` and `--add-contact` separately. The current CLI checks them in that order and exits on the first match; it does not reject mixed action flags. `--demo` only changes the collection path, so mock database access for the queue and contact commands;
-7. malformed API response handling;
+7. malformed API response handling and pagination: mock two nonempty pages with an overlapping company ID, followed by an empty page below the requested result limit; verify unique IDs and termination without real API requests. The current collector stops at the requested unique count or an empty page, but has no explicit page cap for indefinitely repeated nonempty pages; include bounded repeated-page handling as a future test;
 8. retry and timeout behavior, including the details-request stage: the current collector retains the base record after an HTTP error, but a timeout is not handled by that fallback. Mock both outcomes and define the desired partial-result behavior without contacting the live API.
 
 ## Security
