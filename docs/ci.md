@@ -1,6 +1,6 @@
 # Continuous Integration
 
-The repository uses GitHub Actions to run automated tests on every push to `main` and on every pull request targeting `main`.
+The repository uses GitHub Actions to run automated tests on pushes to `main` and on pull requests targeting `main`. The checked-in trigger has no path filter, so a documentation-only push to `main` also qualifies for the workflow; check the result for that specific revision rather than citing a previous run.
 
 ## Workflow
 
@@ -8,7 +8,7 @@ The [Tests workflow](../.github/workflows/tests.yml) runs the `unit-tests` job o
 
 1. checks out the repository;
 2. installs Python 3.12;
-3. restores the pip cache when available;
+3. restores the pip cache when available (dependency installation still runs; this is not a frozen environment);
 4. upgrades pip and installs dependencies from `requirements.txt`;
 5. runs the unit test suite.
 
