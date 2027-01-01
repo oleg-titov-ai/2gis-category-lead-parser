@@ -67,6 +67,8 @@ Unique constraint:
 company_id + contact_type + value
 ```
 
+For an existing key, [`add_company_contact`](../src/db.py) updates the verification marker and replaces the source URL only when the incoming URL is non-null. Repeating the same contact does not create another row; test a repeated synthetic value and confirm the row count stays unchanged while the existing source URL survives an omitted replacement.
+
 ### `enrichment_sources`
 
 Stores enrichment hints and source links for manual or API-based research. Unlike `companies` and `job_companies`, this table has no unique constraint across its source fields; rerunning the demo can append additional hint rows. Its row count is not a count of unique companies or verified contacts.
