@@ -6,7 +6,7 @@ This project uses PostgreSQL as a small lead-research database.
 
 ### `parser_jobs`
 
-Stores each parser run for which `--save-db` is enabled. Collection-only or CSV-only runs do not create a parser job.
+Stores each parser run for which `--save-db` is enabled and reaches the persistence phase. Collection-only or CSV-only runs do not create a parser job. The CLI creates the job, saves companies, saves enrichment sources, and marks the job finished in separate database transactions; Optional CSV export follows those writes. A later error can leave a `running` job with partial saved state, or a `finished` job even if an enabled CSV export fails. Check database and file outcomes separately; failure recovery tests belong in an isolated synthetic database.
 
 | Column | Purpose |
 |---|---|
