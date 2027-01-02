@@ -29,19 +29,7 @@ git status
 git diff --cached
 ```
 
-Before publishing an export, open the CSV once and confirm it contains no unintended local paths, internal IDs, or private contact data.
-
-Also confirm demo exports do not include hidden enrichment columns that are not documented for public use.
-
-Confirm shared demo exports identify only the intended public/demo source and do not expose internal enrichment source metadata.
-
-Record which demo command produced a published CSV so portfolio exports remain reproducible and clearly separate from production data.
-
-Confirm any committed demo CSV uses a documented, stable column set so downstream portfolio examples remain reproducible.
-
-Confirm published source URLs point only to intentionally public pages and do not expose private enrichment endpoints or query tokens.
-
-Confirm each published demo export can be traced to a documented public/demo source without including private lookup metadata.
+Before publishing a synthetic export, inspect the CSV as plain text and compare its full header with the [exporter](../src/exporter.py). Check for unintended columns, local paths, internal IDs, and private contact data. The current exporter does not include dedicated source-ID or provenance columns; record the synthetic collection command, reviewed source commit, and intended demo source separately so readers can trace the file without exposing internal lookup metadata. Verify the documented column set stays stable and that any published URLs point only to intended public pages without private endpoints or query tokens.
 
 Use neutral export filenames that do not contain client names, account names, or local usernames.
 
