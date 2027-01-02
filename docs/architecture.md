@@ -31,7 +31,7 @@ Accepts:
 
 ### Category Selector
 
-Stores allowed categories in `src/categories.py`.
+The [category selector](../src/categories.py) exposes the fixed MVP list through `--list-categories`. The CLI collection path validates the selected category by exact membership in that list, unlike the live city lookup which normalizes case and whitespace. An unknown category is rejected before collection. For a synthetic CLI check, use `--demo` with `ENRICHMENT_ENABLED=false`, `EXPORT_CSV=false` and no `--save-db`; compare a listed category with a deliberately unlisted value.
 
 ### 2GIS Collector
 
