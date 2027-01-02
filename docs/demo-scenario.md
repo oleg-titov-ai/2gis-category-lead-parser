@@ -54,7 +54,7 @@ The checked-in demo collector returns up to three synthetic companies. Database 
 
 The terminal report's `New` and `Duplicates` values describe the in-memory collector output (`len(companies)` and zero); they are not database novelty counts. For a database-backed run, use the separate `DB new` and `DB duplicates` lines to compare inserts with existing records. Phone, website and email counts can overlap, so do not sum them as a count of unique companies.
 
-For the CSV generated in section 3, verify the header and one data row per collected synthetic company (three with the shown limit). With enrichment disabled the exporter leaves `email` empty; prepared search hints are separate from the CSV contact fields. The file is rewritten on each export, so inspect the fresh temporary file rather than an older export in `exports/`.
+For the CSV generated in section 3, verify the header and one data row per collected synthetic company (three with the shown limit). With enrichment disabled the exporter leaves `email` empty; prepared search hints are separate from the CSV contact fields. The file is rewritten on each export, so inspect the fresh temporary file rather than an older export in `exports/`. The [current exporter](../src/exporter.py) associates enrichment by company name, with the last result for a repeated name taking precedence; distinct source IDs are not part of this join. Before exporting enriched results, add a synthetic same-name/different-ID test and require contact attribution by stable company identity in a future implementation.
 
 ## 4. Show Enrichment Queue
 
