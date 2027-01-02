@@ -22,7 +22,7 @@ The repository's `make test` target runs the same discovery command with `python
 
 ## Why CI Matters
 
-Continuous integration helps detect regressions before changes are merged. A successful run demonstrates the current offline unit-test scope on the configured Python runner, not live API or PostgreSQL integration. Dependency installation may use the network; the test suite itself uses demo fixtures and mocked API calls. Review the Actions result for the exact commit before reporting CI as passed.
+Continuous integration helps detect regressions before changes are merged. A successful run demonstrates the current offline unit-test scope on the configured Python runner, not live API or PostgreSQL integration. Dependency installation may use the network; the test suite itself uses demo fixtures and mocked API calls. Review the Actions result for the exact commit before reporting CI as passed. If a job fails, distinguish checkout, interpreter setup, or dependency-installation failures from a failed unit-test assertion; when the test step never ran, record the test result as unverified. The job summary alone is not evidence that tests executed.
 
 ## Current Coverage
 
